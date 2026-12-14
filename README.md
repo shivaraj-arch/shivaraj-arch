@@ -25,6 +25,8 @@ I build AI products end to end, from the data pipeline and the model loop to the
 | **[Karnataka High Court Transparency Monitor](https://karnataka-highcourt.commonfolklabs.com/)** · [scraper](https://github.com/shivaraj-arch/court-scraper) | Turns the court's daily cause list into a public dashboard comparing cases scheduled with cases heard. Every number comes from the parsed data; the LLM only writes prose about it. | Python, PostgreSQL, GitHub Actions, grounded RAG |
 | **[Nifty Analytica](https://play.google.com/store/apps/details?id=com.niftyanalytica)** | NSE Nifty 50 options analytics: open interest, Black-Scholes vs market, implied volatility, institutional flows, and an agent that writes up the day. | React Native, Gemini, vector memory |
 | **[claude-cache-watcher](https://github.com/shivaraj-arch/claude-cache-watcher)** | A VS Code status-bar monitor for Claude Code context fill, token cost and cache health. | JavaScript, VS Code API |
+| **[AI Spark for LinkedIn](https://github.com/shivaraj-arch/linkedin-ai-wheel)** | A browser extension that explains any LinkedIn post in plain language and fact-checks it with source links, using an AI provider you choose: Gemini with Google Search grounding, OpenRouter, Groq, OpenAI, Anthropic and others. Read-only, and API keys stay local. | JavaScript, Chrome/Edge/Firefox extension APIs |
+| **[webrtc-ICE](https://github.com/shivaraj-arch/webrtc-ICE)** | A minimal WebRTC signalling server and test page that exchanges SDP offers and answers and queues ICE candidates so two browsers can connect peer to peer. Built while prototyping the real-time calling for d̪ɐni. | Node.js, Express, WebRTC |
 
 ---
 
@@ -35,6 +37,8 @@ I build AI products end to end, from the data pipeline and the model loop to the
 | **supabase/phoenix** <br><sub>Supabase Realtime client</sub> | [#60](https://github.com/supabase/phoenix/pull/60) | Fixes an orphaned, still-open WebSocket when `disconnect()` runs while the socket is still connecting, as React Native on Android does. Binds open and close handlers to their own connection. Includes regression tests. Fixes [supabase-js#3053](https://github.com/supabase/supabase-js/issues/3053). | In review |
 | **supabase/wrappers** | [#697](https://github.com/supabase/wrappers/pull/697) | Adds the CVE (NVD) Wasm wrapper to the community wrapper catalog | In review |
 | **AXIOVEX/glossa-lab** <br><sub>Indus script research</sub> | [#804](https://github.com/AXIOVEX/glossa-lab/pull/804), [#919](https://github.com/AXIOVEX/glossa-lab/pull/919) | Source-checked archaic Kannada cognates against the Dravidian etymological dictionary. The check exposed mis-cited dictionary entries, which led the maintainers to audit and correct the whole repository. Credited in their v15 preprint. | Credited (v15) |
+| **ktbyers/netmiko** <br><sub>Multi-vendor network SSH library</sub> | [#3258](https://github.com/ktbyers/netmiko/pull/3258) → [#3324](https://github.com/ktbyers/netmiko/pull/3324) | Fixed SSH login on Avaya/Extreme ERS switches, where the Ctrl-Y banner left a blank screen and timed out the prompt match. My commits shipped in the maintainer's PR #3324. | Merged (2023) |
+| **bigchaindb/bigchaindb** | [#1434](https://github.com/bigchaindb/bigchaindb/pull/1434) → [#1512](https://github.com/bigchaindb/bigchaindb/pull/1512) | Added a connection timeout when creating a RethinkDB connection ([#1337](https://github.com/bigchaindb/bigchaindb/issues/1337)), with tests. My 8 commits shipped in #1512. | Merged (2017) |
 
 ---
 
