@@ -6,7 +6,7 @@
 [![Website](https://img.shields.io/badge/commonfolklabs.com-Visit-ff5a5f?style=flat&logo=google-chrome&logoColor=white)](https://commonfolklabs.com)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=maildotru&logoColor=white)](mailto:admin@commonfolklabs.com)
 
-I build AI products end to end, from the data pipeline and the model loop to the mobile app and the security review. I've worked for 15+ years across infrastructure, information security, data engineering and quantitative finance, at Standard Chartered, Xilinx, BNP Paribas, Infosys and others. I now run Commonfolk Labs, which builds tools that make everyday systems such as language, courts and markets work for the people they affect.
+I build AI products end to end, from the data pipeline and the model loop to the mobile app and the security review. I've worked for 15+ years across infrastructure, information security, data engineering and quantitative finance. I now run Commonfolk Labs, which builds tools that make everyday systems such as language, courts and markets work for the people they affect.
 
 - Real-time AI: Gemini Live, LiveKit and WebRTC, with bidirectional voice translation in production on Android
 - Agentic and grounded LLM pipelines: RAG, vector memory, eval harnesses, MCP
