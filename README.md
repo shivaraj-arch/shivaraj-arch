@@ -40,8 +40,8 @@ I build AI products end to end, from the data pipeline and the model loop to the
 
 ## Toolbox
 
-**Languages:** Python · TypeScript / JavaScript · Rust · SQL · Bash · C/C++ · Java
-**AI:** Gemini (Live, agents) · RAG & evals · MCP · LangGraph · TensorFlow · scikit-learn
-**Data & backend:** PostgreSQL · Supabase · PySpark / Hadoop · REST
-**Mobile & real-time:** React Native · LiveKit · WebRTC
-**Infra & security:** GitHub Actions · Docker · Ansible · Jenkins · AWS · GCP · HashiCorp Vault · Zabbix
+- **Languages:** Python · TypeScript / JavaScript · Rust · SQL · Bash · C/C++ · Java
+- **AI:** Gemini (Live, agents) · RAG & evals · MCP · LangGraph · TensorFlow · scikit-learn
+- **Data & backend:** PostgreSQL · Supabase · PySpark / Hadoop · REST
+- **Mobile & real-time:** React Native · LiveKit · WebRTC
+- **Infra & security:** GitHub Actions · Docker · Ansible · Jenkins · AWS · GCP · HashiCorp Vault · Zabbix
